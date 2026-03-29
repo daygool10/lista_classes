@@ -16,9 +16,8 @@ public class Voo {
             if(!cadeiras[i]){
                 return i + 1;
             }
-            return -1;
         }
-        return 0;
+        return -1;
     }
 
     // cadeira livre

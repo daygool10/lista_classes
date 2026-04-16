@@ -1,3 +1,5 @@
+import PILHAS.Pilha;
+
 void main() {
     Pilha p = new Pilha();
 
